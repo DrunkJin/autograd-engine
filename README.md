@@ -4,6 +4,8 @@ A minimal automatic differentiation engine built from scratch with NumPy. No PyT
 
 Implements reverse-mode autodiff (backpropagation) with a clean `Tensor` class that tracks computation graphs and computes gradients automatically.
 
+> **Blog Post**: [Autograd Engine from Scratch: 200 Lines to Beat PyTorch](https://tildalice.io/autograd-engine-from-scratch-200-lines/)
+
 ## What's Inside
 
 ```
